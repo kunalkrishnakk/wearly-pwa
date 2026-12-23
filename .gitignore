@@ -14,6 +14,9 @@ build/
 .DS_Store
 Thumbs.db
 
+# pnpm
+.pnpm-store/
+
 # IDE
 .idea/
 .vscode/
