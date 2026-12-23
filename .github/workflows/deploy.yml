@@ -32,8 +32,8 @@ jobs:
       with:
         node-version: '22'
 
-    - name: Enable corepack
-      run: corepack enable
+    - name: Install pnpm via corepack
+      run: corepack prepare pnpm@latest --activate
 
     - name: Install dependencies
       run: pnpm install --frozen-lockfile
