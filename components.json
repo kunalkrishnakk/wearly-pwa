@@ -1,0 +1,21 @@
+{
+	"$schema": "https://ui.shadcn.com/schema.json",
+	"style": "new-york",
+	"rsc": false,
+	"tailwind": {
+		"config": "tailwind.config.ts",
+		"css": "src/index.css",
+		"customizer": true
+	},
+	"aliases": {
+		"components": "@/components",
+		"utils": "@/utils"
+	},
+	"src": "components",
+	"features": {
+		"styled-components": false,
+		"toolpad": false,
+		"debug": false,
+		"ssr": false
+	}
+}
